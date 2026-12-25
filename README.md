@@ -1,4 +1,4 @@
-> **Archived.** This project is now part of [LLM-Routing-Guards-And-Calibration-Pipeline](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline), where it is developed further. Its code, results and history are in [`sources/Shape-Bucketing-For-Recompilation`](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline/tree/main/sources/Shape-Bucketing-For-Recompilation).
+> **Archived.** This project is now part of [LLM-Control-Plane](https://github.com/rishika1099/LLM-Control-Plane), where it is developed further. Its code, results and history are in [`sources/Shape-Bucketing-For-Recompilation`](https://github.com/rishika1099/LLM-Control-Plane/tree/main/sources/Shape-Bucketing-For-Recompilation).
 
 # Recompilation Storms
 
